@@ -1,0 +1,11 @@
+这是一个基于均值滤波的图像去噪工具，使用python语言编写。
+
+代码的主体部分由ChatGPT生成，我作了一些debug和添加新功能的工作。
+
+使用方法：1. 打开终端，cd到当前项目文件夹，运行：python Mean_Filter_demo.py
+		2. 在各类IDE或vscode中运行"Mean_Filter_demo.py"
+		3. ...
+
+仓库中的图片来源：
+	input.bmp: https://img-blog.csdnimg.cn/20210404005648826.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0FuZ29f,size_16,color_FFFFFF,t_70
+	output.bmp: 由该工具去噪10次后得到的图像
